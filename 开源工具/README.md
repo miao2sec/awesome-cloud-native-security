@@ -185,3 +185,8 @@
 
     - 🔗 链接：<https://github.com/Metarget/k0otkit>
     - 💬 简介：k0otkit（Kubernetes+rootkit）是一种通用的后渗透技术，可用于针对Kubernetes集群的渗透。您可以以快速、隐蔽和连续的方式（反向外壳）操作目标Kubernetes集群中的所有节点。
+
+1. Krawl：Web 蜜罐
+
+    - 🔗 链接：<https://github.com/BlessedRebuS/Krawl>
+    - 💬 简介：可自定义的 Web 蜜罐，用假登录页和金丝雀令牌识别攻击者与爬虫，支持 Docker 和 Helm 部署，并提供 CrowdSec 与 fail2ban 插件。
