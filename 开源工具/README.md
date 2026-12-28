@@ -185,3 +185,9 @@
 
     - 🔗 链接：<https://github.com/Metarget/k0otkit>
     - 💬 简介：k0otkit（Kubernetes+rootkit）是一种通用的后渗透技术，可用于针对Kubernetes集群的渗透。您可以以快速、隐蔽和连续的方式（反向外壳）操作目标Kubernetes集群中的所有节点。
+
+1. Dependency Radar
+
+    - 🔗 链接：<https://github.com/phil-on1407/dependency-radar>
+    - 💬 简介：Dependency Radar 是一款本地优先、免费开源的依赖安全扫描工具，可追踪存在漏洞的依赖副本并回溯到直接依赖，提供 CLI、桌面应用和编辑器扩展。
+
